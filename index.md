@@ -4,17 +4,17 @@ title: Privacy Policy - Medicheck Labels
 
 # Privacy Policy: Medicheck Labels
 
-*Effective date: 17 December 2026*
+*Effective date: 23 December 2026*
 
 Medicheck Labels ("the app") is an Android app that pharmacies use to create and print medicine dispensing labels. It is published by Medicheckco ("we", "us").
 
-**In short: the app works entirely on your device. We do not collect, receive, store, sell or share any personal data. The app has no accounts, no advertising, no analytics and no tracking.**
+**In short: the app works entirely on your device. We do not collect, receive, store, sell or share any personal data. The app has no accounts, no advertising, no analytics and no tracking. The optional Pro purchase is handled by Google Play (section 3).**
 
 ## 1. What the app stores, and where
 
 Everything you enter stays in the app's private storage on your device:
 
-- **Pharmacy details:** pharmacy name, phone number and label footer text.
+- **Pharmacy details:** pharmacy and branch name, address, phone and WhatsApp numbers, email, website, licence or registration number, default pharmacist and label footer text. Only what you choose to enter.
 - **Medicine list:** names, generic names, strengths, dosage forms and the other medicine details you enter or import.
 - **Label templates, printers, instruction phrases, translations and presets** that you set up.
 - **Dispensing sessions and labels.** A label can include optional patient details (patient name, patient reference number, prescription reference number, prescriber and pharmacist). All patient fields are optional.
@@ -33,19 +33,21 @@ We never receive any of this data. No copy is sent to us or to anyone else.
 |---|---|---|
 | Camera | To scan a medicine barcode. Images are decoded on the device and discarded straight away; no image is stored or sent. Scanning is optional: codes can always be typed. | Only when you tap Scan. |
 | Nearby devices (Bluetooth connect) | To send labels to a Bluetooth label printer you have already paired. The app does not scan for devices and does not use your location. | Only when you set up or use a Bluetooth printer. |
-| Internet | Only to send label data straight to a network printer at the address you type in. The app makes no other network connection. | Not asked; granted at install. |
+| Internet | To send label data straight to a network printer at the address you type in, and for Google Play's payment software when you use the Pro page or the app re-checks a purchase (section 3). | Not asked; granted at install. |
+| Google Play billing | To buy Medicheck Pro. Google Play handles the payment; the app never sees your card or account details. | When you open the Pro page or buy, and to re-check a purchase about once a week. |
 | USB (no permission declared) | To send labels to a USB printer. Android asks you to allow each USB device. | When you connect a USB printer. |
 | Biometrics / device lock | Optional app lock. Unlocking uses your device's own fingerprint, face, PIN, pattern or password. The app never sees, stores or sends them. | Only if you turn on app lock. |
 | Background work, wake lock, start at boot, network state | Used by Android's WorkManager library to run the daily automatic deletion described in section 1. The deletion runs on the device and uses no network. | Not asked; granted at install. |
 
 ## 3. Data sent off the device
 
-The app sends data off the device only in these cases, each started by you:
+The app sends data off the device only in these cases. You start each of them, except the weekly re-check of a Pro purchase:
 
 - **Printing:** label images go only to the printer you chose, over Bluetooth, USB or your local network.
 - **Exporting a label** (PNG or PDF), **exporting a translation review sheet** or **making a backup:** the file is saved only where you pick it in Android's file picker. If you pick a cloud folder there, that service's own privacy policy applies to the file. Exported labels and backups can contain patient details you entered; keep them safe.
+- **Medicheck Pro (optional purchase):** the purchase is made with Google Play, under Google's terms and privacy policy. Google Play's payment software, which is part of the app, sends Google technical (diagnostic) information about itself while it is in use. It runs only when you open the Pro page, while you buy, and to re-check a purchase you made (about once a week). The app does not give it any label, patient or medicine information. On the device, the app keeps only whether Pro is unlocked and when that was last checked.
 
-The app contains no advertising, analytics, crash reporting or tracking software. A check in the app's build process stops the build if well-known advertising or analytics components (such as Firebase or Google advertising) are found.
+The app contains no advertising, analytics, crash reporting or tracking software. A check in the app's build process stops the build if well-known advertising, analytics or crash-reporting components (such as Firebase or Google advertising) are found.
 
 ## 4. Backups
 
