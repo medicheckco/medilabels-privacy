@@ -32,8 +32,8 @@ We never receive any of this data. No copy is sent to us or to anyone else.
 | Permission | Why | When it is asked |
 |---|---|---|
 | Camera | To scan a medicine barcode. Images are decoded on the device and discarded straight away; no image is stored or sent. Scanning is optional: codes can always be typed. | Only when you tap Scan. |
-| Nearby devices (Bluetooth connect) | To send labels to a Bluetooth label printer you have already paired. The app does not scan for devices and does not use your location. | Only when you set up or use a Bluetooth printer. |
-| Internet | To send label data straight to a network printer at the address you type in, and for Google Play's payment software when you use the Pro page or the app re-checks a purchase (section 3). | Not asked; granted at install. |
+| Nearby devices (Bluetooth and, on newer Android versions, local network) | To send labels to your Bluetooth or Wi-Fi label printer, and to look for printers near you when you tap Search in "Find my printer". The search stays between the phone and the devices around it. The list of devices found is not saved or sent to anyone. The app does not use it to work out your location. | Only when you search for, set up or use a printer. |
+| Internet | To send label data straight to a network printer at the address you type in or pick, and for Google Play's payment software when you use the Pro page or the app re-checks a purchase (section 3). | Not asked; granted at install. |
 | Google Play billing | To buy Medicheck Pro. Google Play handles the payment; the app never sees your card or account details. | When you open the Pro page or buy, and to re-check a purchase about once a week. |
 | USB (no permission declared) | To send labels to a USB printer. Android asks you to allow each USB device. | When you connect a USB printer. |
 | Biometrics / device lock | Optional app lock. Unlocking uses your device's own fingerprint, face, PIN, pattern or password. The app never sees, stores or sends them. | Only if you turn on app lock. |
