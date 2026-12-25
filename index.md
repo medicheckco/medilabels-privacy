@@ -4,7 +4,7 @@ title: Privacy Policy - Medicheck Labels
 
 # Privacy Policy: Medicheck Labels
 
-*Effective date: 23 December 2026*
+*Effective date: 25 December 2026*
 
 Medicheck Labels ("the app") is an Android app that pharmacies use to create and print medicine dispensing labels. It is published by Medicheckco ("we", "us").
 
@@ -43,7 +43,8 @@ We never receive any of this data. No copy is sent to us or to anyone else.
 
 The app sends data off the device only in these cases. You start each of them, except the weekly re-check of a Pro purchase:
 
-- **Printing:** label images go only to the printer you chose, over Bluetooth, USB or your local network.
+- **Printing on a label printer:** label images go only to the printer you chose, over Bluetooth, USB or your local network.
+- **Printing on A4 with an ordinary printer:** the app passes the page, with any patient details on the labels, to Android's print screen. From there it goes to the printer or print service you pick. Some print services work through the internet; that service's own privacy policy applies to the page then.
 - **Exporting a label** (PNG or PDF), **exporting a translation review sheet** or **making a backup:** the file is saved only where you pick it in Android's file picker. If you pick a cloud folder there, that service's own privacy policy applies to the file. Exported labels and backups can contain patient details you entered; keep them safe.
 - **Medicheck Pro (optional purchase):** the purchase is made with Google Play, under Google's terms and privacy policy. Google Play's payment software, which is part of the app, sends Google technical (diagnostic) information about itself while it is in use. Google may use this technical information to monitor and improve its payment software. It runs only when you open the Pro page, while you buy, and to re-check a purchase you made (about once a week). The app does not give it any label, patient or medicine information. On the device, the app keeps only whether Pro is unlocked and when that was last checked.
 
